@@ -1,0 +1,20 @@
+﻿@model IEnumerable<EmployeeModel>
+
+<table>
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Salary</th>
+        <th>Details</th>
+    </tr>
+    @foreach(EmployeeModel employee in Model)
+    {
+        <tr>
+            <td>@employee.Id</td>
+            <td>@employee.Name</td>
+            <td>@employee.Salary</td>
+            <td><a href="/Employee/Details/@employee.Id">here</a></td>
+        </tr>
+    }
+
+</table>

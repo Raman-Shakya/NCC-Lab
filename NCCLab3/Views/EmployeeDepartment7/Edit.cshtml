@@ -1,0 +1,9 @@
+﻿@model EmployeeDepartmentModel
+
+<form asp-action="EditHandler" asp-controller="EmployeeDepartment7" method="post">
+    <label>Id: <input asp-for="Id" placeholder="@Model.Id" readonly/></label>
+    <label>Name: <input asp-for="Name" placeholder="@Model.Name" /></label>
+    <label>Department: <input asp-for="Department" placeholder="@Model.Department" /></label>
+    <label>Salary: <input asp-for="Salary" placeholder="@Model.Salary" /></label>
+    <button type="submit">Save</button>
+</form>

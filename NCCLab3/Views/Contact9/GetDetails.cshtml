@@ -1,0 +1,16 @@
+﻿@model IEnumerable<Contacts>
+
+<table>
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Message</th>
+    </tr>
+    @foreach(var contact in Model) {
+        <tr>
+            <td>@contact.Id</td>
+            <td>@contact.Name</td>
+            <td>@contact.Message</td>
+        </tr>
+    }
+</table>

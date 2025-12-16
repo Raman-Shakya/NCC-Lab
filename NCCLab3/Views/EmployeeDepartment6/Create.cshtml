@@ -1,0 +1,13 @@
+﻿@model EmployeeDepartmentModel
+
+<form asp-action="Create" asp-controller="EmployeeDepartment6" method="post">
+    <label>Id: <input asp-for="@Model.Id" /></label>
+    <span asp-validation-for="Id" class="text-danger"></span>
+    <label>Name: <input asp-for="@Model.Name" /></label>
+    <span asp-validation-for="Name" class="text-danger"></span>
+    <label>Department: <input asp-for="@Model.Department" /></label>
+    <span asp-validation-for="Department" class="text-danger"></span>
+    <label>Salary: <input asp-for="@Model.Salary" /></label>
+    <span asp-validation-for="Salary" class="text-danger"></span>
+    <button type="submit">Submit</button>
+</form>

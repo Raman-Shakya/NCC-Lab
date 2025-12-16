@@ -1,0 +1,24 @@
+﻿@model IEnumerable<EmployeeDepartmentModel>
+
+<table>
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Salary</th>
+        <th>Details</th>
+    </tr>
+    @foreach(EmployeeDepartmentModel employee in Model)
+    {
+        <tr>
+            <td>@employee.Id</td>
+            <td>@employee.Name</td>
+            <td>@employee.Department</td>
+            <td>@employee.Salary</td>
+            <td><a href="/EmployeeDepartment4/Details/@employee.Id">here</a></td>
+            <td><a href="/EmployeeDepartment4/Edit/@employee.Id">Edit</a></td>
+            <td><a href="/EmployeeDepartment4/Delete/@employee.Id">Delete</a></td>
+        </tr>
+    }
+
+</table>

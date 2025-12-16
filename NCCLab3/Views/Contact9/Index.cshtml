@@ -1,0 +1,23 @@
+﻿@model NCCLab3.Models.Contacts
+
+<h2>Contact Form</h2>
+
+<form asp-action="Post" asp-controller="Contact9" method="post">
+     <div>
+         <label asp-for="Id"></label>
+         <input asp-for="Id" />
+     </div>
+    <div>
+        <label asp-for="Name"></label>
+        <input asp-for="Name" />
+        <span asp-validation-for="Name" style="color:red"></span>
+    </div>
+    <div>
+        <label asp-for="Message"></label>
+        <textarea asp-for="Message"></textarea>
+        <span asp-validation-for="Message" style="color:red"></span>
+    </div>
+    <div>
+        <button type="submit">Submit</button>
+    </div>
+</form>

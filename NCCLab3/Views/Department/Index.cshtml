@@ -1,0 +1,27 @@
+﻿@model IEnumerable<NCCLab3.Models.DepartmentModel>
+
+<h2>Departments</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Location</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var dept in Model)
+        {
+            <tr>
+                <td>@dept.Name</td>
+                <td>@dept.Location</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@dept.Id">Details</a> |
+                    <a asp-action="Edit" asp-route-id="@dept.Id">Edit</a> |
+                    <a asp-action="Delete" asp-route-id="@dept.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
